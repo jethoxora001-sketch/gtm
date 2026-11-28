@@ -9033,7 +9033,7 @@ local function CreateCreditText()
       end
 
       -- Isme [ ] pehle se theek dikh rahe the, isliye wahi rakha hai
-      txt2:SetText("LUA PAK  [ V12 ]")
+      txt2:SetText("LUA PAK  [ IOS ]")
       txt2:SetColorAndOpacity(FSlateColor(FLinearColor(0, 1, 0, 1)))  -- GREEN
 
       if txt2.Font then
